@@ -1,0 +1,132 @@
+{
+  "data_sha256": "24be36dd5ceeaaa027b1392921f544072c4c22ba2466c6dde12b71ce4eb7252b",
+  "out_of_sample_start": "2024-01-01",
+  "first_execution": "2005-11-01",
+  "last_observation": "2026-10-30",
+  "trading_cost_bps": 10.0,
+  "slippage_bps": 5.0,
+  "x_sentiment_status": "not_recorded",
+  "reddit_sentiment_status": "not_recorded",
+  "metrics": [
+    {
+      "window": "Full history",
+      "portfolio": "Conviction Dial",
+      "trading_days": 5281,
+      "total_return_pct": 425.85349817027736,
+      "cagr_pct": 8.242644609570803,
+      "volatility_pct": 14.574184019588735,
+      "sharpe_rf0": 0.61663430200909,
+      "max_drawdown_pct": -26.696924724382633
+    },
+    {
+      "window": "Full history",
+      "portfolio": "SPY buy-and-hold",
+      "trading_days": 5281,
+      "total_return_pct": 820.5258574390847,
+      "cagr_pct": 11.173709327753855,
+      "volatility_pct": 19.1091901413899,
+      "sharpe_rf0": 0.6500275994156389,
+      "max_drawdown_pct": -55.18943906774112
+    },
+    {
+      "window": "Full history",
+      "portfolio": "60/40 SPY/AGG",
+      "trading_days": 5281,
+      "total_return_pct": 422.01650845464593,
+      "cagr_pct": 8.20482456402063,
+      "volatility_pct": 11.477464425855807,
+      "sharpe_rf0": 0.744524035487168,
+      "max_drawdown_pct": -35.42241670793141
+    },
+    {
+      "window": "Full history",
+      "portfolio": "200-day trend filter",
+      "trading_days": 5281,
+      "total_return_pct": 586.6784572893202,
+      "cagr_pct": 9.629743152676152,
+      "volatility_pct": 13.048806917657291,
+      "sharpe_rf0": 0.7701715008929381,
+      "max_drawdown_pct": -29.51072172916159
+    },
+    {
+      "window": "In sample",
+      "portfolio": "Conviction Dial",
+      "trading_days": 4570,
+      "total_return_pct": 379.1408484308911,
+      "cagr_pct": 9.024037048977608,
+      "volatility_pct": 14.652848287582604,
+      "sharpe_rf0": 0.6632022996923697,
+      "max_drawdown_pct": -26.696924724382633
+    },
+    {
+      "window": "In sample",
+      "portfolio": "SPY buy-and-hold",
+      "trading_days": 4570,
+      "total_return_pct": 460.61849574908547,
+      "cagr_pct": 9.972270748811685,
+      "volatility_pct": 19.619066918920133,
+      "sharpe_rf0": 0.5828224293557482,
+      "max_drawdown_pct": -55.18943906774112
+    },
+    {
+      "window": "In sample",
+      "portfolio": "60/40 SPY/AGG",
+      "trading_days": 4570,
+      "total_return_pct": 274.2484589911071,
+      "cagr_pct": 7.548739030026264,
+      "volatility_pct": 11.727268822264714,
+      "sharpe_rf0": 0.6792747386875478,
+      "max_drawdown_pct": -35.42241670793141
+    },
+    {
+      "window": "In sample",
+      "portfolio": "200-day trend filter",
+      "trading_days": 4570,
+      "total_return_pct": 391.73035576538086,
+      "cagr_pct": 9.180070835503805,
+      "volatility_pct": 13.173756184769045,
+      "sharpe_rf0": 0.7329195119119911,
+      "max_drawdown_pct": -29.51072172916159
+    },
+    {
+      "window": "Out of sample",
+      "portfolio": "Conviction Dial",
+      "trading_days": 711,
+      "total_return_pct": 9.749252206811821,
+      "cagr_pct": 3.3521567073382608,
+      "volatility_pct": 14.064470245117395,
+      "sharpe_rf0": 0.30497306412099845,
+      "max_drawdown_pct": -14.572157095447402
+    },
+    {
+      "window": "Out of sample",
+      "portfolio": "SPY buy-and-hold",
+      "trading_days": 711,
+      "total_return_pct": 64.19826752399564,
+      "cagr_pct": 19.215620683874988,
+      "volatility_pct": 15.440752085638662,
+      "sharpe_rf0": 1.215352155828316,
+      "max_drawdown_pct": -18.75522908468189
+    },
+    {
+      "window": "Out of sample",
+      "portfolio": "60/40 SPY/AGG",
+      "trading_days": 711,
+      "total_return_pct": 39.48394333055907,
+      "cagr_pct": 12.518458322858805,
+      "volatility_pct": 9.723756981512054,
+      "sharpe_rf0": 1.2616690658537755,
+      "max_drawdown_pct": -11.246081658776564
+    },
+    {
+      "window": "Out of sample",
+      "portfolio": "200-day trend filter",
+      "trading_days": 711,
+      "total_return_pct": 39.64532578439306,
+      "cagr_pct": 12.564582081573228,
+      "volatility_pct": 12.222796209742146,
+      "sharpe_rf0": 1.0296824541946736,
+      "max_drawdown_pct": -10.117663785744258
+    }
+  ]
+}

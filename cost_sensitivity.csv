@@ -1,0 +1,7 @@
+scenario,window,cd_cagr_pct,spy_cagr_pct,cd_sharpe,spy_sharpe,cd_max_dd_pct,spy_max_dd_pct,annual_one_way_turnover
+Zero cost (0 bps),Full history,8.954907,11.173709,0.661729,0.650028,-25.900494,-55.189439,4.418909
+Zero cost (0 bps),Out of sample,4.140796,19.215621,0.359281,1.215352,-14.353626,-18.755229,5.053053
+Baseline (10 + 5 bps),Full history,8.242645,11.173709,0.616634,0.650028,-26.696925,-55.189439,4.418909
+Baseline (10 + 5 bps),Out of sample,3.352157,19.215621,0.304973,1.215352,-14.572157,-18.755229,5.053053
+Stress (25 + 10 bps),Full history,7.299155,11.173709,0.556283,0.650028,-27.759049,-55.189439,4.418909
+Stress (25 + 10 bps),Out of sample,2.308804,19.215621,0.232635,1.215352,-14.862945,-18.755229,5.053053

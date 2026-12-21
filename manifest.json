@@ -1,0 +1,284 @@
+{
+  "provider": "Yahoo Finance public chart endpoint; daily adjusted close (split/dividend adjusted)",
+  "retrieved_at_utc": "2026-11-03T09:06:57.667361+00:00",
+  "requested_start_inclusive": "2005-01-01",
+  "requested_end_exclusive": "2026-11-01",
+  "observed_end": "2026-10-30",
+  "calendar": "SPY exchange sessions, America/New_York",
+  "symbols": [
+    "XLB",
+    "XLE",
+    "XLF",
+    "XLI",
+    "XLK",
+    "XLP",
+    "XLU",
+    "XLV",
+    "XLY",
+    "QQQ",
+    "IWM",
+    "IJR",
+    "IJH",
+    "IWD",
+    "IWF",
+    "IVE",
+    "IVW",
+    "VNQ",
+    "EFA",
+    "EEM",
+    "SPY",
+    "AGG"
+  ],
+  "data_sha256": "24be36dd5ceeaaa027b1392921f544072c4c22ba2466c6dde12b71ce4eb7252b",
+  "raw_files": {
+    "XLB": {
+      "file": "data/raw/XLB.csv",
+      "sha256": "48b897aa46c5e18eeafbe2376b6e3a5db5068ec803a56d925958c8f6e77d2d2e"
+    },
+    "XLE": {
+      "file": "data/raw/XLE.csv",
+      "sha256": "88db7c7816b47045cf2eb9abad8ad6954e8a02367683f38c9ee9d5f2b850a139"
+    },
+    "XLF": {
+      "file": "data/raw/XLF.csv",
+      "sha256": "13a9bb83cb27c89b145fa9db79213606eddbfa3a91b4e31a7ec7578fbb7cafda"
+    },
+    "XLI": {
+      "file": "data/raw/XLI.csv",
+      "sha256": "fa2a4ce87ee0921e1fe4555e7b4355bd8b062f95ce9b50a63276c88c224a63de"
+    },
+    "XLK": {
+      "file": "data/raw/XLK.csv",
+      "sha256": "45c982f0411038daed3a35d96f70377133441b136d7b3d5e8a41abea21f37958"
+    },
+    "XLP": {
+      "file": "data/raw/XLP.csv",
+      "sha256": "ad829121011e9ae82c43b1d88a31f34bacbbc1706144e9e7c02dd9bc728cfdc3"
+    },
+    "XLU": {
+      "file": "data/raw/XLU.csv",
+      "sha256": "984eb7947c86f595db67ecbe3c5eab15256420773f8da9f279ad1aed24cb367b"
+    },
+    "XLV": {
+      "file": "data/raw/XLV.csv",
+      "sha256": "393a31052b02986d520a8571138d2f11837bb4d572e4d7d9bbc1137183692624"
+    },
+    "XLY": {
+      "file": "data/raw/XLY.csv",
+      "sha256": "94e75cfcc36ceb113511e8023f08b7a397f5723d2d4a80c50c74ea8e56799722"
+    },
+    "QQQ": {
+      "file": "data/raw/QQQ.csv",
+      "sha256": "ab2884d7bc4c8b2b4e5cf5ef9dd4f36993b9bf1dca7f218d62ec14ff2c9e3a3c"
+    },
+    "IWM": {
+      "file": "data/raw/IWM.csv",
+      "sha256": "e4d467361d4a6bc70fe4d089ac9d6bcba2a677e4bc1e010baeb5cf8f30a8fa0c"
+    },
+    "IJR": {
+      "file": "data/raw/IJR.csv",
+      "sha256": "201e8a9cc8b5177c39065cac7d780e251d2e8505658054628ae1ac0dee0c5ce1"
+    },
+    "IJH": {
+      "file": "data/raw/IJH.csv",
+      "sha256": "540b588dcf5d7e3441dfb01476624c92a388ba7f1f0e975648464fd854e18e01"
+    },
+    "IWD": {
+      "file": "data/raw/IWD.csv",
+      "sha256": "edda8e17c40b20af40e5040830795def0c8e5113f967e8169f70be30fd5adefe"
+    },
+    "IWF": {
+      "file": "data/raw/IWF.csv",
+      "sha256": "818ae5de7602c470e70da19faca75abc3b92db52753cdf0bccee54186a5a0dc7"
+    },
+    "IVE": {
+      "file": "data/raw/IVE.csv",
+      "sha256": "35e65adb2f8531f3abd6fe5b49550caf8c535e0cae09060420e8a7747a648375"
+    },
+    "IVW": {
+      "file": "data/raw/IVW.csv",
+      "sha256": "410d78c198282543d3ccff965159338c3317fcacfe95a807922daa4588078e56"
+    },
+    "VNQ": {
+      "file": "data/raw/VNQ.csv",
+      "sha256": "8e529a5067710429d30dba67816c8b42d38c1b8bcdde8429b2f16c92b6e72cf2"
+    },
+    "EFA": {
+      "file": "data/raw/EFA.csv",
+      "sha256": "4bd634bb2c289e7b6a9222da415fa042b474d1744c863228d63ce0a1cdd0d5e0"
+    },
+    "EEM": {
+      "file": "data/raw/EEM.csv",
+      "sha256": "e23f8615c05a5e98946ddf44a57221ae8aa49f7ecf6f2233a57750936e238909"
+    },
+    "SPY": {
+      "file": "data/raw/SPY.csv",
+      "sha256": "ed475618c974cacf45839832ffeaa24680ea163f01a27fe70d38723eb94424d6"
+    },
+    "AGG": {
+      "file": "data/raw/AGG.csv",
+      "sha256": "d2a0ba72302d46801c0b0de120052c85e95b60944ea819c833e15016c9ab2bed"
+    }
+  },
+  "quality": {
+    "XLB": {
+      "first_date": "2005-01-03",
+      "last_date": "2026-10-30",
+      "observations": 5492,
+      "missing_sessions_during_observed_life": 0,
+      "large_one_day_adjusted_returns_over_60pct": 0
+    },
+    "XLE": {
+      "first_date": "2005-01-03",
+      "last_date": "2026-10-30",
+      "observations": 5492,
+      "missing_sessions_during_observed_life": 0,
+      "large_one_day_adjusted_returns_over_60pct": 0
+    },
+    "XLF": {
+      "first_date": "2005-01-03",
+      "last_date": "2026-10-30",
+      "observations": 5492,
+      "missing_sessions_during_observed_life": 0,
+      "large_one_day_adjusted_returns_over_60pct": 0
+    },
+    "XLI": {
+      "first_date": "2005-01-03",
+      "last_date": "2026-10-30",
+      "observations": 5492,
+      "missing_sessions_during_observed_life": 0,
+      "large_one_day_adjusted_returns_over_60pct": 0
+    },
+    "XLK": {
+      "first_date": "2005-01-03",
+      "last_date": "2026-10-30",
+      "observations": 5492,
+      "missing_sessions_during_observed_life": 0,
+      "large_one_day_adjusted_returns_over_60pct": 0
+    },
+    "XLP": {
+      "first_date": "2005-01-03",
+      "last_date": "2026-10-30",
+      "observations": 5492,
+      "missing_sessions_during_observed_life": 0,
+      "large_one_day_adjusted_returns_over_60pct": 0
+    },
+    "XLU": {
+      "first_date": "2005-01-03",
+      "last_date": "2026-10-30",
+      "observations": 5492,
+      "missing_sessions_during_observed_life": 0,
+      "large_one_day_adjusted_returns_over_60pct": 0
+    },
+    "XLV": {
+      "first_date": "2005-01-03",
+      "last_date": "2026-10-30",
+      "observations": 5492,
+      "missing_sessions_during_observed_life": 0,
+      "large_one_day_adjusted_returns_over_60pct": 0
+    },
+    "XLY": {
+      "first_date": "2005-01-03",
+      "last_date": "2026-10-30",
+      "observations": 5492,
+      "missing_sessions_during_observed_life": 0,
+      "large_one_day_adjusted_returns_over_60pct": 0
+    },
+    "QQQ": {
+      "first_date": "2005-01-03",
+      "last_date": "2026-10-30",
+      "observations": 5492,
+      "missing_sessions_during_observed_life": 0,
+      "large_one_day_adjusted_returns_over_60pct": 0
+    },
+    "IWM": {
+      "first_date": "2005-01-03",
+      "last_date": "2026-10-30",
+      "observations": 5492,
+      "missing_sessions_during_observed_life": 0,
+      "large_one_day_adjusted_returns_over_60pct": 0
+    },
+    "IJR": {
+      "first_date": "2005-01-03",
+      "last_date": "2026-10-30",
+      "observations": 5492,
+      "missing_sessions_during_observed_life": 0,
+      "large_one_day_adjusted_returns_over_60pct": 0
+    },
+    "IJH": {
+      "first_date": "2005-01-03",
+      "last_date": "2026-10-30",
+      "observations": 5492,
+      "missing_sessions_during_observed_life": 0,
+      "large_one_day_adjusted_returns_over_60pct": 0
+    },
+    "IWD": {
+      "first_date": "2005-01-03",
+      "last_date": "2026-10-30",
+      "observations": 5492,
+      "missing_sessions_during_observed_life": 0,
+      "large_one_day_adjusted_returns_over_60pct": 0
+    },
+    "IWF": {
+      "first_date": "2005-01-03",
+      "last_date": "2026-10-30",
+      "observations": 5492,
+      "missing_sessions_during_observed_life": 0,
+      "large_one_day_adjusted_returns_over_60pct": 0
+    },
+    "IVE": {
+      "first_date": "2005-01-03",
+      "last_date": "2026-10-30",
+      "observations": 5492,
+      "missing_sessions_during_observed_life": 0,
+      "large_one_day_adjusted_returns_over_60pct": 0
+    },
+    "IVW": {
+      "first_date": "2005-01-03",
+      "last_date": "2026-10-30",
+      "observations": 5492,
+      "missing_sessions_during_observed_life": 0,
+      "large_one_day_adjusted_returns_over_60pct": 0
+    },
+    "VNQ": {
+      "first_date": "2005-01-03",
+      "last_date": "2026-10-30",
+      "observations": 5492,
+      "missing_sessions_during_observed_life": 0,
+      "large_one_day_adjusted_returns_over_60pct": 0
+    },
+    "EFA": {
+      "first_date": "2005-01-03",
+      "last_date": "2026-10-30",
+      "observations": 5492,
+      "missing_sessions_during_observed_life": 0,
+      "large_one_day_adjusted_returns_over_60pct": 0
+    },
+    "EEM": {
+      "first_date": "2005-01-03",
+      "last_date": "2026-10-30",
+      "observations": 5492,
+      "missing_sessions_during_observed_life": 0,
+      "large_one_day_adjusted_returns_over_60pct": 0
+    },
+    "SPY": {
+      "first_date": "2005-01-03",
+      "last_date": "2026-10-30",
+      "observations": 5492,
+      "missing_sessions_during_observed_life": 0,
+      "large_one_day_adjusted_returns_over_60pct": 0
+    },
+    "AGG": {
+      "first_date": "2005-01-03",
+      "last_date": "2026-10-30",
+      "observations": 5492,
+      "missing_sessions_during_observed_life": 0,
+      "large_one_day_adjusted_returns_over_60pct": 0
+    }
+  },
+  "known_limits": [
+    "Yahoo may revise historic adjusted closes after new corporate actions or corrections.",
+    "ETF selection is a fixed present-day universe (survivorship/selection bias).",
+    "No missing price is backfilled before an ETF's inception."
+  ]
+}
