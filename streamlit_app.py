@@ -145,9 +145,14 @@ def main() -> None:
         s_map = {k: float(v) for k, v in social_payload["merged_sentiment_scores"].items()}
 
     res = backtest(prices, run_cfg, sentiment_map=s_map)
-    pv: pd.DataFrame = res.get("portfolio_value", pd.DataFrame())
-    metrics_df: pd.DataFrame = res.get("metrics", pd.DataFrame())
-    signals_df: pd.DataFrame = res.get("monthly_signals", pd.DataFrame())
+    if isinstance(res, dict):
+        pv: pd.DataFrame = res.get("portfolio_value", pd.DataFrame())
+        metrics_df: pd.DataFrame = res.get("metrics", pd.DataFrame())
+        signals_df: pd.DataFrame = res.get("monthly_signals", pd.DataFrame())
+    else:
+        pv = getattr(res, "portfolio_value", pd.DataFrame())
+        metrics_df = getattr(res, "metrics", pd.DataFrame())
+        signals_df = getattr(res, "monthly_signals", pd.DataFrame())
 
     tab_overview, tab_metrics, tab_signals, tab_live = st.tabs(
         ["Overview & Charts", "Metrics & Export", "Monthly Signals", "Live Market & Sentiment"]
