@@ -145,14 +145,24 @@ def main() -> None:
         s_map = {k: float(v) for k, v in social_payload["merged_sentiment_scores"].items()}
 
     res = backtest(prices, run_cfg, sentiment_map=s_map)
-    if isinstance(res, dict):
-        pv: pd.DataFrame = res.get("portfolio_value", pd.DataFrame())
-        metrics_df: pd.DataFrame = res.get("metrics", pd.DataFrame())
-        signals_df: pd.DataFrame = res.get("monthly_signals", pd.DataFrame())
-    else:
-        pv = getattr(res, "portfolio_value", pd.DataFrame())
-        metrics_df = getattr(res, "metrics", pd.DataFrame())
-        signals_df = getattr(res, "monthly_signals", pd.DataFrame())
+
+    def _pick_df(obj: Any, candidates: tuple[str, ...]) -> pd.DataFrame:
+        for key in candidates:
+            val = obj.get(key) if isinstance(obj, dict) else getattr(obj, key, None)
+            if isinstance(val, pd.DataFrame) and not val.empty:
+                return val
+        return pd.DataFrame()
+
+    pv = _pick_df(res, ("portfolio_value", "portfolio_values", "values", "equity_curves", "equity"))
+    metrics_df = _pick_df(res, ("metrics", "metrics_df", "summary"))
+    signals_df = _pick_df(res, ("monthly_signals", "signals", "signal_log"))
+
+    # Fallback to saved portfolio_value.csv if BacktestResult uses another attribute name
+    if pv.empty:
+        for local_pv in (ROOT / "results" / "portfolio_value.csv", ROOT / "portfolio_value.csv"):
+            if local_pv.exists():
+                pv = pd.read_csv(local_pv, index_col=0, parse_dates=True)
+                break
 
     tab_overview, tab_metrics, tab_signals, tab_live = st.tabs(
         ["Overview & Charts", "Metrics & Export", "Monthly Signals", "Live Market & Sentiment"]
